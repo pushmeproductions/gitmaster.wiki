@@ -1,3 +1,4 @@
+![inheritance board](http://i.imgur.com/ifXflPq.jpg?1)
 ![room layout](http://i.imgur.com/MCyeHRw.jpg?1)
 ![corridor and cell](http://i.imgur.com/DVWadeH.jpg)
 ![staffroom and core](http://i.imgur.com/vPfCsBe.jpg)
