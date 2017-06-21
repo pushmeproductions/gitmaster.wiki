@@ -1,0 +1,5 @@
+![room layout](http://i.imgur.com/MCyeHRw.jpg?1)
+![corridor and cell](http://i.imgur.com/DVWadeH.jpg)
+![staffroom and core](http://i.imgur.com/vPfCsBe.jpg)
+![escape and ui](http://i.imgur.com/274Ch8Q.jpg)
+![redux state](http://i.imgur.com/zETEFtz.jpg?1)
